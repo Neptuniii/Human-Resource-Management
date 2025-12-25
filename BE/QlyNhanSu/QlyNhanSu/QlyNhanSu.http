@@ -1,0 +1,6 @@
+@QlyNhanSu_HostAddress = http://localhost:5215
+
+GET {{QlyNhanSu_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
